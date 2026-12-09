@@ -1,22 +1,46 @@
-# Hi, I'm Moazzam 👋
+# Hi, I'm Moazzam Ali Khan 👋
 
-I build web apps and Python tools, and I'm exploring data science and machine learning.
+**Biomedical Engineer & AI Researcher.** I work on machine learning, computer vision and software engineering for healthcare and assistive technology.
 
-## 🚀 Projects
+- 🎓 MASc in Software Engineering (thesis-based) at **Ontario Tech University**, Canada (2026–2028)
+- 🎓 MSc in Artificial Intelligence, **University of Salford**, UK (Distinction)
+- 🥇 BE in Biomedical Engineering, **Ziauddin University** (Gold Medalist, CGPA 3.94/4.00)
+- 👨‍🏫 Teaching Assistant: Lean Production System Engineering (Ontario Tech) and Object-Oriented Programming (Salford)
+- 🤖 AI Trainer for LLMs: rubric design, model evaluation and RLHF (DataAnnotation, Micro1)
 
-| Project | What it is | Tech |
+## 🔬 Research interests
+
+AI for healthcare · Computer vision & pose estimation · Wearable medical devices · Assistive technology · Machine learning for signals (acoustic and biomedical)
+
+## 🚀 Featured projects
+
+| Project | Description | Tech |
 |---|---|---|
-| [Weather Dashboard](https://github.com/moazzamak1214/weather-dashboard) | Search any city for current weather and a 7-day forecast | HTML, CSS, JavaScript, REST API |
-| [Expense Tracker](https://github.com/moazzamak1214/expense-tracker) | Track income and spending, with a hand-drawn category chart and CSV export | HTML, CSS, JavaScript, Canvas |
-| [Task Manager CLI](https://github.com/moazzamak1214/task-manager-cli) | A to-do list for the terminal, with priorities, due dates and tests | Python, argparse, unittest |
-| [Spam Classifier](https://github.com/moazzamak1214/spam-classifier) | Naive Bayes text classifier written from scratch, with cross-validation | Python, machine learning |
+| [Steam Game Recommender](https://github.com/moazzamak1214/steam-game-recommender) | ALS collaborative filtering on 200K Steam interactions, with 6 MLflow-tracked experiments | PySpark, MLlib, MLflow, Databricks |
+
+## 📄 Research & publications
+
+**Published**
+- *Development of a Wearable Heat Stroke Detection and Controlling System*, International Journal of Biomedical Engineering and Science, 2023
+- *Innovative Blind Stick for the Visually Impaired*, Journal of Innovative Engineering Technologies, 2023
+
+**Conference presentations**
+- *Investigating the Effects of Work Tasks on the Posture of Laborers*, International Biomedical & Digital Health Conference, Karachi, 2023
+- *Non-Invasive Blood Sugar Measurement Method*, Biomedical Engineering and Innovative Technology Conference, 2022
+
+**In preparation**
+- AI-Driven Recognition of Urdu Sign Language Using Deep CNN and Pose Estimation Networks
+- Acoustic Identification through Machine Learning Techniques
+- E-zheimers: Assistive Technology for Alzheimer's Patients and Caregivers
+- A Comprehensive Review of Wearable Devices in Alzheimer's and Dementia Care
 
 ## 🛠️ Skills
 
-**Languages:** Python · JavaScript · HTML · CSS
-**Areas:** Web development · Command-line tools · Machine learning basics · Testing
-**Tools:** Git · GitHub · VS Code
+**Languages:** Python · MATLAB · C · C++ · Arduino
+**AI / ML:** TensorFlow · PyTorch · scikit-learn · OpenCV · YOLO · NLP
+**Data & big data:** pandas · NumPy · PySpark · MLflow · Databricks
+**Biomedical:** Sensor integration · Signal processing · IoT systems · Medical imaging equipment
 
-## 📫 Get in touch
+## 📫 Connect
 
-Open an issue on any of my repos. I'm happy to talk about code!
+[LinkedIn](https://www.linkedin.com/in/moazzam-ali-khan-123a2723a/)
