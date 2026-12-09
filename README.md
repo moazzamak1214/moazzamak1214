@@ -16,6 +16,8 @@ AI for healthcare · Computer vision & pose estimation · Wearable medical devic
 
 | Project | Description | Tech |
 |---|---|---|
+| [LLM Eval Kit](https://github.com/moazzamak1214/llm-eval-kit) | Toolkit for evaluating LLMs: reference metrics (EM, F1, ROUGE-L, BLEU), rubric and pairwise LLM-as-a-judge with position-bias control, bootstrap CIs, paired significance tests and Cohen's κ judge-human agreement | Python, OpenAI/Anthropic/Ollama APIs, pytest, GitHub Actions |
+| [RAG Eval Pipeline](https://github.com/moazzamak1214/rag-eval-pipeline) | Retrieval-augmented QA built from scratch (BM25, TF-IDF, hybrid reciprocal rank fusion) with cited answers, abstention, and recall@k / MRR / nDCG / groundedness evaluation | Python, information retrieval, LLMs, pytest |
 | [Dementia Adaptive Monitoring](https://github.com/moazzamak1214/dementia-adaptive-monitoring) | MSc dissertation: per-patient adaptive alert thresholds vs static cut-offs on OASIS-2, plus a leakage-free benchmark of Random Forest, XGBoost, FT-Transformer and TabM (best ROC-AUC 0.935) | Python, scikit-learn, PyTorch, XGBoost |
 | [YOLO Posture Detection](https://github.com/moazzamak1214/yolo-posture-detection) | YOLOv8 vs YOLOv9 for detecting correct and incorrect posture in backpack users, trained on a custom ethically collected dataset (mAP@50 0.925) | PyTorch, Ultralytics YOLO, Roboflow |
 | [Steam Game Recommender](https://github.com/moazzamak1214/steam-game-recommender) | ALS collaborative filtering on 200K Steam interactions, with 6 MLflow-tracked experiments | PySpark, MLlib, MLflow, Databricks |
