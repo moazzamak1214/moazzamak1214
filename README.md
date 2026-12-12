@@ -29,7 +29,7 @@ AI for healthcare · Computer vision & pose estimation · Wearable medical devic
 ## 📄 Research & publications
 
 **Published**
-- *Development of a Wearable Heat Stroke Detection and Controlling System*, International Journal of Biomedical Engineering and Science, 2023
+- *Development of a Wearable Heat Stroke Detection and Controlling System*, Pakistan Journal of Science, 75(4), 645–651, 2023. [doi:10.57041/pjs.v75i04.1036](https://doi.org/10.57041/pjs.v75i04.1036)
 - *Innovative Blind Stick for the Visually Impaired*, Journal of Innovative Engineering Technologies, 2023
 
 **Conference presentations**
